@@ -1,29 +1,25 @@
 {
-  "latestVersionCode": 34,
-  "latestVersionName": "0.25.0",
+  "latestVersionCode": 35,
+  "latestVersionName": "0.26.0",
   "minimumRequiredVersionCode": 33,
-  "apkUrl": "https://github.com/Shakonsss/LoveForTwo-updates/releases/download/v0.25.0/LoveForTwo-v0.25.0.apk",
+  "apkUrl": "https://github.com/Shakonsss/LoveForTwo-updates/releases/download/v0.26.0/LoveForTwo-v0.26.0.apk",
   "apkSha256": "",
   "changelogRo": [
-    "Trimiterea inimii răspunde mai rapid",
-    "Îmbunătățiri pentru XP-ul bonus la iubire",
-    "Îmbunătățiri pentru reply și status mesaje în Chat",
-    "Corectări pentru Notițe și italic",
-    "Îmbunătățiri pentru selectorul de culoare și HEX în widget",
-    "Întrebări noi pentru Întrebarea zilei",
-    "Corectări pentru notificări și săgeata de scroll"
+    "Păstrarea și restaurarea progresului relației",
+    "Confirmare pentru schimbarea datei relației",
+    "Trimiterea iubirii este mai rapidă și mai plăcută",
+    "Pet adăugat în versiune Beta",
+    "Îmbunătățiri pentru Întrebarea zilei"
   ],
   "changelogEn": [
-    "Faster heart sending feedback",
-    "Improvements for love bonus XP",
-    "Improvements for Chat replies and message status",
-    "Fixes for Notes and italic formatting",
-    "Improvements for color picker and HEX input in widget",
-    "New Questions of the Day",
-    "Fixes for notifications and scroll indicator"
+    "Relationship progress can now be saved and restored",
+    "Confirmation for relationship date changes",
+    "Sending love is now faster and more enjoyable",
+    "Pet added in Beta",
+    "Improvements to the Question of the Day"
   ],
   "changelog": [
-    "Heart, XP, Chat, Notes, widget, questions and notification fixes"
+    "Relationship progress, date confirmation, love sending, Pet Beta and Question of the Day improvements"
   ],
-  "forceUpdate": false
+  "forceUpdate": true
 }
