@@ -1,27 +1,23 @@
 {
-  "latestVersionCode": 36,
-  "latestVersionName": "0.27.0",
-  "minimumRequiredVersionCode": 33,
-  "apkUrl": "https://github.com/Shakonsss/LoveForTwo-updates/releases/download/v0.27.0/LoveForTwo-v0.27.0.apk",
+  "latestVersionCode": 37,
+  "latestVersionName": "0.28.0",
+  "minimumRequiredVersionCode": 37,
+  "apkUrl": "https://github.com/Shakonsss/LoveForTwo-updates/releases/download/v0.28.0/LoveForTwo-v0.28.0.apk",
   "apkSha256": "",
   "changelogRo": [
-    "Istoricul relației și o amintire specială în fiecare lună",
-    "Progresul relației poate fi salvat și restaurat",
-    "Schimbarea datei relației necesită confirmarea ambilor parteneri",
-    "Trimiterea iubirii are animație și vibrații sincronizate",
-    "Pet disponibil în Beta, cu reacții noi",
-    "Îmbunătățiri și recompense corecte pentru Întrebarea zilei"
+    "Animăluțul BETA are progres mai accesibil și recompense protejate",
+    "Conectarea și înregistrarea sunt acum pe același ecran",
+    "Reacțiile vechi nu mai trimit notificări după reconectare",
+    "Întrebările zilei arată răspunsurile și numărul întrebărilor rămase"
   ],
   "changelogEn": [
-    "Relationship History and a special memory every month",
-    "Relationship progress can now be saved and restored",
-    "Relationship date changes now require both partners' confirmation",
-    "Sending love now has synchronized animation and vibrations",
-    "Pet available in Beta, with new reactions",
-    "Question of the Day improvements and correct rewards"
+    "The BETA pet now has more accessible progression and protected rewards",
+    "Sign in and registration now share one screen",
+    "Old reactions no longer trigger notifications after signing back in",
+    "Daily questions now show answer status and your pending question count"
   ],
   "changelog": [
-    "Relationship History, monthly memories, Pet Beta and Question of the Day improvements"
+    "Public Pet BETA, easier progression and daily question improvements"
   ],
   "forceUpdate": true
 }
