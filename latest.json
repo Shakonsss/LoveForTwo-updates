@@ -1,23 +1,39 @@
 {
-  "latestVersionCode": 37,
-  "latestVersionName": "0.28.0",
-  "minimumRequiredVersionCode": 37,
-  "apkUrl": "https://github.com/Shakonsss/LoveForTwo-updates/releases/download/v0.28.0/LoveForTwo-v0.28.0.apk",
+  "latestVersionCode": 38,
+  "latestVersionName": "0.29.0",
+  "minimumRequiredVersionCode": 38,
+  "apkUrl": "https://github.com/Shakonsss/LoveForTwo-updates/releases/download/v0.29.0/LoveForTwo-v0.29.0.apk",
   "apkSha256": "",
   "changelogRo": [
-    "Animăluțul BETA are progres mai accesibil și recompense protejate",
-    "Conectarea și înregistrarea sunt acum pe același ecran",
-    "Reacțiile vechi nu mai trimit notificări după reconectare",
-    "Întrebările zilei arată răspunsurile și numărul întrebărilor rămase"
+    "Chat optimizat cu încărcarea progresivă a mesajelor",
+    "Pornire mai rapidă și acces offline la datele disponibile",
+    "Sincronizare îmbunătățită și consum redus de resurse",
+    "Statistici și progres mai stabile și mai precise",
+    "Confirmarea citirii mesajelor a fost optimizată",
+    "Desene optimizate pentru încărcare rapidă și consum redus de date",
+    "Detectarea automată a pierderii și revenirii conexiunii la internet",
+    "Personalizare extinsă a culorilor și temelor",
+    "Previzualizări detaliate și actualizate în timp real",
+    "Selectorul de culori permite acum ajustarea precisă prin glisare",
+    "Progresul animăluțului BETA este suspendat temporar",
+    "Îmbunătățiri generale de performanță și stabilitate"
   ],
   "changelogEn": [
-    "The BETA pet now has more accessible progression and protected rewards",
-    "Sign in and registration now share one screen",
-    "Old reactions no longer trigger notifications after signing back in",
-    "Daily questions now show answer status and your pending question count"
+    "Optimized chat with progressive message loading",
+    "Faster startup and offline access to available data",
+    "Improved synchronization and reduced resource usage",
+    "More reliable and accurate statistics and progression",
+    "Optimized message read receipts",
+    "Optimized drawings for faster loading and reduced data usage",
+    "Automatic detection of internet connection loss and recovery",
+    "Expanded color and theme customization",
+    "Detailed previews with real-time updates",
+    "The color picker now supports precise drag adjustments",
+    "BETA pet progression is temporarily paused",
+    "General performance and stability improvements"
   ],
   "changelog": [
-    "Public Pet BETA, easier progression and daily question improvements"
+    "Performance, scalability, safe offline mode and advanced theme customization"
   ],
   "forceUpdate": true
 }
