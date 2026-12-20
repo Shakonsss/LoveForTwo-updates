@@ -1,39 +1,32 @@
 {
-  "latestVersionCode": 38,
-  "latestVersionName": "0.29.0",
+  "latestVersionCode": 39,
+  "latestVersionName": "0.30.0",
   "minimumRequiredVersionCode": 38,
-  "apkUrl": "https://github.com/Shakonsss/LoveForTwo-updates/releases/download/v0.29.0/LoveForTwo-v0.29.0.apk",
+  "forceUpdate": true,
+  "apkUrl": "https://github.com/Shakonsss/LoveForTwo-updates/releases/download/v0.30.0/LoveForTwo-v0.30.0.apk",
   "apkSha256": "",
   "changelogRo": [
-    "Chat optimizat cu încărcarea progresivă a mesajelor",
-    "Pornire mai rapidă și acces offline la datele disponibile",
-    "Sincronizare îmbunătățită și consum redus de resurse",
-    "Statistici și progres mai stabile și mai precise",
-    "Confirmarea citirii mesajelor a fost optimizată",
-    "Desene optimizate pentru încărcare rapidă și consum redus de date",
-    "Detectarea automată a pierderii și revenirii conexiunii la internet",
-    "Personalizare extinsă a culorilor și temelor",
-    "Previzualizări detaliate și actualizate în timp real",
-    "Selectorul de culori permite acum ajustarea precisă prin glisare",
-    "Progresul animăluțului BETA este suspendat temporar",
-    "Îmbunătățiri generale de performanță și stabilitate"
+    "Felicitări de Anul Nou și o capsulă pe care o deschideți peste un an.",
+    "Trimiteți semnale de iubire și primiți același XP ca la inimă.",
+    "Spuneți cum vă simțiți și de ce aveți nevoie.",
+    "Adăugați amintiri în istoricul relației.",
+    "Previzualizări personalizate pentru teme și un widget mai flexibil.",
+    "Status online mai precis și mesaje offline mai vizibile."
   ],
   "changelogEn": [
-    "Optimized chat with progressive message loading",
-    "Faster startup and offline access to available data",
-    "Improved synchronization and reduced resource usage",
-    "More reliable and accurate statistics and progression",
-    "Optimized message read receipts",
-    "Optimized drawings for faster loading and reduced data usage",
-    "Automatic detection of internet connection loss and recovery",
-    "Expanded color and theme customization",
-    "Detailed previews with real-time updates",
-    "The color picker now supports precise drag adjustments",
-    "BETA pet progression is temporarily paused",
-    "General performance and stability improvements"
+    "New Year greetings and a time capsule to open a year later.",
+    "Send love signals and earn the same XP as with the heart.",
+    "Share your mood and what you need.",
+    "Add memories to your relationship timeline.",
+    "Personalized theme previews and a more flexible widget.",
+    "More reliable online status and clearer offline alerts."
   ],
   "changelog": [
-    "Performance, scalability, safe offline mode and advanced theme customization"
-  ],
-  "forceUpdate": true
+    "New Year greetings and a time capsule to open a year later.",
+    "Send love signals and earn the same XP as with the heart.",
+    "Share your mood and what you need.",
+    "Add memories to your relationship timeline.",
+    "Personalized theme previews and a more flexible widget.",
+    "More reliable online status and clearer offline alerts."
+  ]
 }
