@@ -1,32 +1,32 @@
 {
-  "latestVersionCode": 39,
-  "latestVersionName": "0.30.0",
+  "latestVersionCode": 40,
+  "latestVersionName": "0.30.1",
   "minimumRequiredVersionCode": 38,
   "forceUpdate": true,
-  "apkUrl": "https://github.com/Shakonsss/LoveForTwo-updates/releases/download/v0.30.0/LoveForTwo-v0.30.0.apk",
+  "apkUrl": "https://github.com/Shakonsss/LoveForTwo-updates/releases/download/v0.30.1/LoveForTwo-v0.30.1.apk",
   "apkSha256": "",
   "changelogRo": [
-    "Felicitări de Anul Nou și o capsulă pe care o deschideți peste un an.",
-    "Trimiteți semnale de iubire și primiți același XP ca la inimă.",
-    "Spuneți cum vă simțiți și de ce aveți nevoie.",
-    "Adăugați amintiri în istoricul relației.",
-    "Previzualizări personalizate pentru teme și un widget mai flexibil.",
-    "Status online mai precis și mesaje offline mai vizibile."
+    "Mesajele și reacțiile apar mai repede în chat.",
+    "Sincronizare mai stabilă la revenirea internetului.",
+    "Status online mai precis pe mai multe dispozitive.",
+    "Arhiva capsulelor este accesibilă tot anul.",
+    "Aprecieri la răspunsuri, date în chat și meniuri mai clare.",
+    "Vizite mai dese în pagina Animăluț și praguri noi pentru realizările de streak."
   ],
   "changelogEn": [
-    "New Year greetings and a time capsule to open a year later.",
-    "Send love signals and earn the same XP as with the heart.",
-    "Share your mood and what you need.",
-    "Add memories to your relationship timeline.",
-    "Personalized theme previews and a more flexible widget.",
-    "More reliable online status and clearer offline alerts."
+    "Messages and reactions appear faster in chat.",
+    "More reliable syncing when you reconnect.",
+    "More accurate online status across devices.",
+    "Browse your time capsules all year.",
+    "Like answers, see date labels in chat and navigate clearer menus.",
+    "More visits on the Pet screen and new streak achievement milestones."
   ],
   "changelog": [
-    "New Year greetings and a time capsule to open a year later.",
-    "Send love signals and earn the same XP as with the heart.",
-    "Share your mood and what you need.",
-    "Add memories to your relationship timeline.",
-    "Personalized theme previews and a more flexible widget.",
-    "More reliable online status and clearer offline alerts."
+    "Messages and reactions appear faster in chat.",
+    "More reliable syncing when you reconnect.",
+    "More accurate online status across devices.",
+    "Browse your time capsules all year.",
+    "Like answers, see date labels in chat and navigate clearer menus.",
+    "More visits on the Pet screen and new streak achievement milestones."
   ]
 }
