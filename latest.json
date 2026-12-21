@@ -1,32 +1,23 @@
 {
-  "latestVersionCode": 40,
-  "latestVersionName": "0.30.1",
+  "latestVersionCode": 41,
+  "latestVersionName": "0.30.2",
   "minimumRequiredVersionCode": 38,
   "forceUpdate": true,
-  "apkUrl": "https://github.com/Shakonsss/LoveForTwo-updates/releases/download/v0.30.1/LoveForTwo-v0.30.1.apk",
+  "apkUrl": "https://github.com/Shakonsss/LoveForTwo-updates/releases/download/v0.30.2/LoveForTwo-v0.30.2.apk",
   "apkSha256": "",
   "changelogRo": [
-    "Mesajele și reacțiile apar mai repede în chat.",
-    "Sincronizare mai stabilă la revenirea internetului.",
-    "Status online mai precis pe mai multe dispozitive.",
-    "Arhiva capsulelor este accesibilă tot anul.",
-    "Aprecieri la răspunsuri, date în chat și meniuri mai clare.",
-    "Vizite mai dese în pagina Animăluț și praguri noi pentru realizările de streak."
+    "Mai multe întrebări ale zilei, cu opțiune 18+ doar dacă ambii parteneri sunt de acord.",
+    "Poți răspunde în chat la răspunsul partenerului la întrebarea zilei.",
+    "Poți schimba starea fără pauză, iar fereastra cu nevoi apare mai repede."
   ],
   "changelogEn": [
-    "Messages and reactions appear faster in chat.",
-    "More reliable syncing when you reconnect.",
-    "More accurate online status across devices.",
-    "Browse your time capsules all year.",
-    "Like answers, see date labels in chat and navigate clearer menus.",
-    "More visits on the Pet screen and new streak achievement milestones."
+    "More daily questions, with optional 18+ questions when both partners opt in.",
+    "Reply to your partner’s daily answer directly in chat.",
+    "Change your mood without a cooldown and see the needs prompt sooner."
   ],
   "changelog": [
-    "Messages and reactions appear faster in chat.",
-    "More reliable syncing when you reconnect.",
-    "More accurate online status across devices.",
-    "Browse your time capsules all year.",
-    "Like answers, see date labels in chat and navigate clearer menus.",
-    "More visits on the Pet screen and new streak achievement milestones."
+    "More daily questions, with optional 18+ questions when both partners opt in.",
+    "Reply to your partner’s daily answer directly in chat.",
+    "Change your mood without a cooldown and see the needs prompt sooner."
   ]
 }
