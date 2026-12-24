@@ -1,23 +1,26 @@
 {
-  "latestVersionCode": 41,
-  "latestVersionName": "0.30.2",
+  "latestVersionCode": 42,
+  "latestVersionName": "0.30.3",
   "minimumRequiredVersionCode": 38,
   "forceUpdate": true,
-  "apkUrl": "https://github.com/Shakonsss/LoveForTwo-updates/releases/download/v0.30.2/LoveForTwo-v0.30.2.apk",
+  "apkUrl": "https://github.com/Shakonsss/LoveForTwo-updates/releases/download/v0.30.3/LoveForTwo-v0.30.3.apk",
   "apkSha256": "",
   "changelogRo": [
-    "Mai multe întrebări ale zilei, cu opțiune 18+ doar dacă ambii parteneri sunt de acord.",
-    "Poți răspunde în chat la răspunsul partenerului la întrebarea zilei.",
-    "Poți schimba starea fără pauză, iar fereastra cu nevoi apare mai repede."
+    "Am îmbunătățit indicatoarele „Văzut”, „Scrie…” și punctul roșu pentru mesaje necitite.",
+    "Notificările de chat dispar când vezi mesajele. Am eliminat avertizarea temporară la deschiderea chatului din notificări.",
+    "Vezi când partenerul răspunde la o întrebare restantă și data originală a întrebării.",
+    "Secțiunea „Ce e nou?” afișează din nou noutățile versiunii instalate."
   ],
   "changelogEn": [
-    "More daily questions, with optional 18+ questions when both partners opt in.",
-    "Reply to your partner’s daily answer directly in chat.",
-    "Change your mood without a cooldown and see the needs prompt sooner."
+    "Improved the Seen, Typing and unread message indicators.",
+    "Chat notifications clear as you view messages. Opening chat from a notification no longer shows a temporary warning.",
+    "See when your partner answers a pending question, along with its original date.",
+    "What’s new now shows the changes for your installed version."
   ],
   "changelog": [
-    "More daily questions, with optional 18+ questions when both partners opt in.",
-    "Reply to your partner’s daily answer directly in chat.",
-    "Change your mood without a cooldown and see the needs prompt sooner."
+    "Improved the Seen, Typing and unread message indicators.",
+    "Chat notifications clear as you view messages. Opening chat from a notification no longer shows a temporary warning.",
+    "See when your partner answers a pending question, along with its original date.",
+    "What’s new now shows the changes for your installed version."
   ]
 }
